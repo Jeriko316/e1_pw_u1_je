@@ -1,0 +1,51 @@
+.container {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+button {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+
+
+body {
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #eee;
+}
+
+.contenedor {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+     display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+input,
+button {
+    margin: 5px;
+    padding: 8px;
+    width: 200px;
+}
+
+table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #aaa;
+    padding: 8px;
+}
